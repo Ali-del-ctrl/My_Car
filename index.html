@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Car | Premium Dealership</title>
+  <meta name="description" content="Browse 500+ certified luxury vehicles. Find your dream car with My Car." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/cc.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+  <div class="ambient-light" id="ambientLight"></div>
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-brand-text">My<em>Car</em></div>
+    <div class="loader-bar">
+      <div class="loader-fill"></div>
+    </div>
+  </div>
+  <!-- ══════════════════════════════
+       HEADER
+  ══════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="header-scan-line"></div>
+    <div class="header-bottom-glow"></div>
+    <div class="header-inner">
+      <!-- LOGO -->
+      <a href="#home" class="logo" aria-label="My Car Home">
+        <div class="logo-text-wrap">
+          <span class="logo-name">My<em>Car</em></span>
+          <span class="logo-tagline">LUXURY AUTOMOBILES</span>
+        </div>
+      </a>
+      <!-- DESKTOP NAV -->
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active"><span>Home</span></a>
+        <!-- BUY NOW MEGA DROPDOWN -->
+        <div class="nav-mega-wrap" id="buyNowWrap">
+          <button class="nav-link buy-now-btn" id="buyNowBtn" aria-expanded="false" aria-haspopup="true">
+            <span>Buy Now</span> <i class="fa-solid fa-chevron-down buy-chevron"></i>
+          </button>
+          <div class="mega-dropdown" id="megaDropdown" role="menu">
+            <div class="mega-inner">
+              <!-- TWO COLUMNS -->
+              <div class="mega-cols">
+                <!-- SEARCH BY MAKE logo -->
+                <div class="mega-col">
+                  <h4 class="mega-col-title"><i class="fa-solid fa-car"></i> Search by Make</h4>
+                  <div class="mega-brand-grid">
+                    <button class="mega-brand-item" data-brand-filter="bmw" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/BMW_logo_(white).svg.png" alt="BMW" />
+                      </div>
+                      <span>BMW</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="audi" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/audi-brand-symbol-logo-white-design-german-cars-vector-45971916.avif"
+                          alt="Audi" />
+                      </div>
+                      <span>Audi</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="mercedes" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/mercedes-brand-logo-symbol-white-design-german-car-vector-46100382.avif"
+                          alt="Mercedes" />
+                      </div>
+                      <span>Mercedes</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="porsche" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/be58562e9797263b5670edf49e0f9f6d.jpg" alt="Porsche" />
+                      </div>
+                      <span>Porsche</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="ferrari" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/db8c7bf827f36ae0bce48444ff22c2ff.jpg" alt="Ferrari" />
+                      </div>
+                      <span>Ferrari</span>
+                    </button>
+                    <button class="mega-brand-item" data-brand-filter="lamborghini" data-close-mega>
+                      <div class="mega-brand-logo">
+                        <img src="logo/f1cb47a1862122e97e26fa1b37a7e810.jpg" alt="Lamborghini" />
+                      </div>
+                      <span>Lamborghini</span>
+                    </button>
+                  </div>
+                </div>
+                <!-- SEARCH BY MODEL & BODY -->
+                <div class="mega-col mega-col-border">
+                  <h4 class="mega-col-title" style="margin-top:1.2rem"><i class="fa-solid fa-tags"></i> Body Type</h4>
+                  <ul class="mega-list">
+                    <li><button class="mega-list-btn" data-type-filter="suv" data-close-mega>SUV</button></li>
+                    <li><button class="mega-list-btn" data-type-filter="sedan" data-close-mega>Sedan</button></li>
+                    <li><button class="mega-list-btn" data-type-filter="sport" data-close-mega>Sport / Coupe</button>
+                    </li>
+                    <li><button class="mega-list-btn" data-type-filter="electric" data-type-is-fuel="true"
+                        data-close-mega>Electric</button></li>
+                    <li><a href="#cars" class="mega-view-all" data-close-mega>View All <i
+                          class="fa-solid fa-arrow-right"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="#brands-sec" class="nav-link"><span>Brands</span></a>
+        <a href="#cars" class="nav-link"><span>Cars</span></a>
+        <a href="#how-it-works" class="nav-link"><span>How It Works</span></a>
+        <a href="#team" class="nav-link"><span>Team</span></a>
+        <a href="#why-us" class="nav-link"><span>Features</span></a>
+        <a href="#testimonials" class="nav-link"><span>Reviews</span></a>
+        <a href="#contact" class="nav-link"><span>Contact</span></a>
+      </nav>
+      <!-- HEADER RIGHT -->
+      <div class="header-right">
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="btn-theme" title="Toggle Theme (Light/Dark)">
+          <i class="fa-solid fa-sun sun-icon"></i>
+          <i class="fa-solid fa-moon moon-icon"></i>
+        </button>
+        <button class="btn-auth-login" id="btnLogin" onclick="openAuthModal('login')">
+          <i class="fa-regular fa-user"></i> Login
+        </button>
+        <button class="btn-auth-signup" id="btnSignup" onclick="openAuthModal('signup')">
+          Sign Up
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#home" class="mob-link" data-close>Home</a>
+      <a href="#brands-sec" class="mob-link" data-close>Brands</a>
+      <a href="#cars" class="mob-link" data-close>Cars</a>
+      <a href="#how-it-works" class="mob-link" data-close>How It Works</a>
+      <a href="#team" class="mob-link" data-close>Team</a>
+      <a href="#why-us" class="mob-link" data-close>Features</a>
+      <a href="#testimonials" class="mob-link" data-close>Reviews</a>
+      <a href="#contact" class="mob-link" data-close>Contact</a>
+      <a href="#cars" class="btn-cta mob-cta" data-close>Browse Cars <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </header>
+  <!-- ══════════════════════════════
+       HERO  (Pure Cinematic Video)
+  ══════════════════════════════ -->
+  <section class="hero" id="home">
+    <!-- Cinematic Racing Video Background -->
+    <div class="hero-video-wrap">
+      <video class="hero-video" autoplay muted loop playsinline poster="">
+        <source
+          src="https://assets.mixkit.co/videos/preview/mixkit-super-car-driving-through-a-mountain-road-42780-large.mp4"
+          type="video/mp4" />
+      </video>
+      <div class="hero-video-overlay"></div>
+    </div>
+    <!-- Animated overlays -->
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-scanline-anim"></div>
+    <!-- CONTENT -->
+    <div class="hero-body center-focused">
+      <div class="hero-text fade-up" style="--fd:.2s">
+        <div class="hero-pill"><i class="fa-solid fa-crown"></i> #1 Luxury Platform · UAE 2024</div>
+        <h1 class="hero-h1">
+          <span class="h1-line1">Experience The</span>
+          <span class="h1-line2 glitch" data-text="Extraordinary">Extraordinary</span>
+        </h1>
+        <p class="hero-sub">Browse 500+ premium certified vehicles from the world's most iconic brands. Experience
+          breathtaking power, ultimate comfort, and unmatched prestige.</p>
+        <div class="hero-actions center-actions">
+          <a href="#cars" class="btn-primary">Explore Collection <i class="fa-solid fa-chevron-right"></i></a>
+          <button id="engineBtn" class="btn-ghost"><i class="fa-solid fa-circle-play"></i> Watch Showreel</button>
+        </div>
+        <div class="trust-row center-trust">
+          <div class="trust-chip"><i class="fa-solid fa-shield-halved"></i> Certified</div>
+          <div class="trust-divider"></div>
+          <div class="trust-chip"><i class="fa-solid fa-rotate"></i> 7-Day Return</div>
+          <div class="trust-divider"></div>
+          <div class="trust-chip"><i class="fa-solid fa-headset"></i> 24/7 Support</div>
+        </div>
+      </div>
+    </div>
+    <!-- SEARCH BAR -->
+    <div class="search-wrap fade-up" style="--fd:.8s">
+      <div class="search-box">
+        <div class="sf">
+          <label class="sf-label"><i class="fa-solid fa-car"></i> Car Type</label>
+          <div class="sf-select-wrap">
+            <select id="searchType">
+              <option value="">All Types</option>
+              <option value="sedan">Sedan</option>
+              <option value="suv">SUV</option>
+              <option value="sport">Sport</option>
+              <option value="coupe">Coupe</option>
+            </select>
+            <i class="fa-solid fa-chevron-down sf-arrow"></i>
+          </div>
+        </div>
+        <div class="sf-sep"></div>
+        <div class="sf">
+          <label class="sf-label"><i class="fa-solid fa-tag"></i> Max Price</label>
+          <div class="sf-select-wrap">
+            <select id="searchPrice">
+              <option value="">Any Price</option>
+              <option value="70000">Up to $70k</option>
+              <option value="100000">Up to $100k</option>
+              <option value="150000">Up to $150k</option>
+              <option value="999999">$150k+</option>
+            </select>
+            <i class="fa-solid fa-chevron-down sf-arrow"></i>
+          </div>
+        </div>
+        <div class="sf-sep"></div>
+        <div class="sf">
+          <label class="sf-label"><i class="fa-solid fa-gas-pump"></i> Fuel</label>
+          <div class="sf-select-wrap">
+            <select id="searchFuel">
+              <option value="">All Fuels</option>
+              <option value="petrol">Petrol</option>
+              <option value="electric">Electric</option>
+              <option value="hybrid">Hybrid</option>
+            </select>
+            <i class="fa-solid fa-chevron-down sf-arrow"></i>
+          </div>
+        </div>
+        <div class="sf-input-group">
+          <input type="text" id="searchTextInput" placeholder='Search brand, model…' />
+          <button class="btn-mic" id="voiceBtn" title="Voice Search">
+            <i class="fa-solid fa-microphone" id="micIcon"></i>
+          </button>
+          <button class="btn-search-go" id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i> Search
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       STATS
+  ══════════════════════════════ -->
+  <section class="stats-strip">
+    <div class="stats-inner">
+      <div class="stat-cell reveal-up" style="--d:0s">
+        <span class="s-num" data-target="500">0</span><span class="s-suf">+</span>
+        <span class="s-lbl">Cars Listed</span>
+      </div>
+      <span class="s-div"></span>
+      <div class="stat-cell reveal-up" style="--d:.1s">
+        <span class="s-num" data-target="50">0</span><span class="s-suf">+</span>
+        <span class="s-lbl">Brands</span>
+      </div>
+      <span class="s-div"></span>
+      <div class="stat-cell reveal-up" style="--d:.2s">
+        <span class="s-num" data-target="10000">0</span><span class="s-suf">+</span>
+        <span class="s-lbl">Happy Clients</span>
+      </div>
+      <span class="s-div"></span>
+      <div class="stat-cell reveal-up" style="--d:.3s">
+        <span class="s-num" data-target="15">0</span><span class="s-suf">+</span>
+        <span class="s-lbl">Years Experience</span>
+      </div>
+      <span class="s-div"></span>
+      <div class="stat-cell reveal-up" style="--d:.4s">
+        <span class="s-num" data-target="99">0</span><span class="s-suf">%</span>
+        <span class="s-lbl">Satisfaction</span>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       BRANDS MARQUEE
+  ══════════════════════════════ -->
+  <section class="brands-section" id="brands-sec">
+    <div class="sec-head reveal-up">
+      <span class="sec-tag">Top Brands</span>
+      <h2 class="sec-title">Trusted <span class="accent">Manufacturers</span></h2>
+      <p class="sec-sub">We partner with the world's most prestigious automotive brands.</p>
+    </div>
+    <div class="marquee-shell">
+      <div class="marquee-row dir-left">
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> BMW</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Audi</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Mercedes-Benz</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Porsche</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Ferrari</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Lamborghini</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Bentley</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Rolls-Royce</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Maserati</div>
+        <!-- dupe -->
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> BMW</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Audi</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Mercedes-Benz</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Porsche</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Ferrari</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Lamborghini</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Bentley</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Rolls-Royce</div>
+        <div class="brand-chip"><i class="fa-solid fa-car-side"></i> Maserati</div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       HOT OFFERS CAROUSEL
+  ══════════════════════════════ -->
+  <section class="offers-section">
+    <div class="sec-head reveal-up">
+      <span class="sec-tag">Limited Time</span>
+      <h2 class="sec-title">Hot <span class="accent">Offers</span></h2>
+      <p class="sec-sub">Exclusive deals on premium vehicles — grab yours before they're gone.</p>
+    </div>
+    <div class="carousel-shell">
+      <div class="offers-track" id="offersTrack">
+        <!-- Add a few manual cards, JavaScript will not clear them unless programmed, currently pure HTML CSS here -->
+        <div class="offer-card">
+          <div class="off-badge">-15%</div>
+          <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=80"
+            alt="BMW M4 Competition" />
+          <div class="off-body">
+            <h3>BMW M4 Competition</h3>
+            <div class="off-prices"><span class="op-old">$95,000</span><span class="op-new">$80,750</span></div>
+          </div>
+        </div>
+        <div class="offer-card">
+          <div class="off-badge">-20%</div>
+          <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=600&q=80"
+            alt="Audi R8" />
+          <div class="off-body">
+            <h3>Audi R8 V10 Plus</h3>
+            <div class="off-prices"><span class="op-old">$175,000</span><span class="op-new">$140,000</span></div>
+          </div>
+        </div>
+        <div class="offer-card">
+          <div class="off-badge">-10%</div>
+          <img src="img/images.jpeg" alt="Mercedes S-Class" />
+          <div class="off-body">
+            <h3>Mercedes S-Class AMG</h3>
+            <div class="off-prices"><span class="op-old">$150,000</span><span class="op-new">$135,000</span></div>
+          </div>
+        </div>
+        <div class="offer-card">
+          <div class="off-badge">-25%</div>
+          <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=600&q=80"
+            alt="Audi Q8" />
+          <div class="off-body">
+            <h3>Audi Q8 S-Line</h3>
+            <div class="off-prices"><span class="op-old">$90,000</span><span class="op-new">$67,500</span></div>
+          </div>
+        </div>
+        <div class="offer-card">
+          <div class="off-badge">-18%</div>
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80"
+            alt="Porsche Cayenne" />
+          <div class="off-body">
+            <h3>Porsche Cayenne Turbo</h3>
+            <div class="off-prices"><span class="op-old">$220,000</span><span class="op-new">$180,000</span></div>
+          </div>
+        </div>
+        <div class="offer-card">
+          <div class="off-badge">-12%</div>
+          <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=600&q=80"
+            alt="BMW M5" />
+          <div class="off-body">
+            <h3>BMW M5 Competition</h3>
+            <div class="off-prices"><span class="op-old">$136,000</span><span class="op-new">$120,000</span></div>
+          </div>
+        </div>
+        <!-- Duplicates to allow looping -->
+        <div class="offer-card">
+          <div class="off-badge">-15%</div>
+          <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=600&q=80"
+            alt="BMW M4" />
+          <div class="off-body">
+            <h3>BMW M4 Competition</h3>
+            <div class="off-prices"><span class="op-old">$95,000</span><span class="op-new">$80,750</span></div>
+          </div>
+        </div>
+        <div class="offer-card">
+          <div class="off-badge">-20%</div>
+          <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=600&q=80"
+            alt="Audi R8" />
+          <div class="off-body">
+            <h3>Audi R8 V10 Plus</h3>
+            <div class="off-prices"><span class="op-old">$175,000</span><span class="op-new">$140,000</span></div>
+          </div>
+        </div>
+        <div class="offer-card">
+          <div class="off-badge">-10%</div>
+          <img src="img/gclass (1).jpeg" alt="Mercedes" />
+          <div class="off-body">
+            <h3>Mercedes G-Class</h3>
+            <div class="off-prices"><span class="op-old">$150,000</span><span class="op-new">$135,000</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       CARS COLLECTION
+  ══════════════════════════════ -->
+  <section class="cars-section" id="cars">
+    <div class="sec-head reveal-up">
+      <span class="sec-tag">Our Fleet</span>
+      <h2 class="sec-title">Premium <span class="accent">Collection</span></h2>
+      <p class="sec-sub">Hand-picked machines for elite drivers. Filter and find yours.</p>
+    </div>
+    <div id="noResults" class="no-results" style="display:none">
+      <i class="fa-solid fa-car-burst"></i>
+      <h3>No Cars Found</h3>
+      <p>Adjust your filters or search terms.</p>
+      <button id="resetFilter" class="btn-primary" style="margin-top:1rem">Reset Filters</button>
+    </div>
+    <div class="cars-layout">
+      <!-- SIDEBAR -->
+      <aside class="filter-sidebar reveal-left">
+        <div class="filter-title"><i class="fa-solid fa-sliders"></i> Filter</div>
+        <div class="fg">
+          <div class="fg-label">Brand</div>
+          <label class="fc"><input type="checkbox" data-filter="brand" value="bmw" checked /> BMW</label>
+          <label class="fc"><input type="checkbox" data-filter="brand" value="audi" checked /> Audi</label>
+          <label class="fc"><input type="checkbox" data-filter="brand" value="mercedes" checked /> Mercedes</label>
+          <label class="fc"><input type="checkbox" data-filter="brand" value="porsche" checked /> Porsche</label>
+        </div>
+        <div class="fg">
+          <div class="fg-label">Max Price</div>
+          <div class="range-minmax"><span>$20k</span><span>$250k</span></div>
+          <input type="range" min="20000" max="250000" value="250000" id="priceRange" class="price-slider" />
+          <div class="range-val">Up to: <strong id="priceDisplay">$250,000</strong></div>
+        </div>
+        <div class="fg">
+          <div class="fg-label">Year</div>
+          <label class="fc"><input type="checkbox" data-filter="year" value="2024" checked /> 2024</label>
+          <label class="fc"><input type="checkbox" data-filter="year" value="2023" checked /> 2023</label>
+          <label class="fc"><input type="checkbox" data-filter="year" value="2022" checked /> 2022</label>
+        </div>
+        <div class="fg">
+          <div class="fg-label">Fuel</div>
+          <label class="fc"><input type="checkbox" data-filter="fuel" value="petrol" checked /> Petrol</label>
+          <label class="fc"><input type="checkbox" data-filter="fuel" value="electric" checked /> Electric</label>
+          <label class="fc"><input type="checkbox" data-filter="fuel" value="hybrid" checked /> Hybrid</label>
+        </div>
+        <div class="fg">
+          <div class="fg-label">Transmission</div>
+          <label class="fc"><input type="checkbox" data-filter="gear" value="auto" checked /> Automatic</label>
+          <label class="fc"><input type="checkbox" data-filter="gear" value="dsg" checked /> DSG</label>
+        </div>
+        <button class="btn-apply" id="applyFilter">Apply Filters</button>
+        <button class="btn-reset" id="resetFilter2">Reset All</button>
+      </aside>
+      <div class="cars-grid" id="carsGrid"></div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       HOW IT WORKS
+  ══════════════════════════════ -->
+  <section class="how-section" id="how-it-works">
+    <div class="sec-head reveal-up">
+      <span class="sec-tag">Simple Process</span>
+      <h2 class="sec-title">How It <span class="accent">Works</span></h2>
+      <p class="sec-sub">Your dream car in 4 easy steps — no stress, no hidden fees.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-card reveal-up" style="--d:.0s">
+        <div class="how-num">01</div>
+        <div class="how-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+        <h3>Search & Filter</h3>
+        <p>Use our powerful search to find vehicles by brand, model, price, fuel type, and more.</p>
+        <div class="how-connector"></div>
+      </div>
+      <div class="how-card reveal-up" style="--d:.15s">
+        <div class="how-num">02</div>
+        <div class="how-icon"><i class="fa-solid fa-calendar-check"></i></div>
+        <h3>Book a Test Drive</h3>
+        <p>Schedule a test drive at our showroom or request a home visit — totally free.</p>
+        <div class="how-connector"></div>
+      </div>
+      <div class="how-card reveal-up" style="--d:.3s">
+        <div class="how-num">03</div>
+        <div class="how-icon"><i class="fa-solid fa-file-signature"></i></div>
+        <h3>Sign & Finance</h3>
+        <p>100% digital paperwork. Flexible financing options tailored to your budget.</p>
+        <div class="how-connector"></div>
+      </div>
+      <div class="how-card reveal-up" style="--d:.45s">
+        <div class="how-num">04</div>
+        <div class="how-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <h3>Delivered to You</h3>
+        <p>Your certified car delivered to your doorstep within 48 hours, anywhere in the UAE.</p>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       OUR TEAM (NEW)
+  ══════════════════════════════ -->
+  <section class="team-section" id="team">
+    <div class="sec-head reveal-up">
+      <span class="sec-tag">The Experts</span>
+      <h2 class="sec-title">Meet Our <span class="accent">Team</span></h2>
+      <p class="sec-sub">The passionate automotive specialists behind the wheel of My Car.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal-up" style="--d:0s">
+        <div class="t-img-box">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+            alt="Kareem Mostafa" />
+          <div class="t-overlay">
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="t-info">
+          <h3>Kareem Mostafa</h3>
+          <span class="t-role">CEO & Founder</span>
+          <p>15+ years redefining luxury automotive retail in the UAE.</p>
+        </div>
+      </div>
+      <div class="team-card reveal-up" style="--d:.15s">
+        <div class="t-img-box">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+            alt="Sarah Ahmad" />
+          <div class="t-overlay">
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="t-info">
+          <h3>Sarah Ahmad</h3>
+          <span class="t-role">Head of Finance</span>
+          <p>Expert in crafting flexible and transparent financing solutions.</p>
+        </div>
+      </div>
+      <div class="team-card reveal-up" style="--d:.3s">
+        <div class="t-img-box">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80"
+            alt="Omar Zaki" />
+          <div class="t-overlay">
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="t-info">
+          <h3>Omar Zaki</h3>
+          <span class="t-role">Chief Master Mechanic</span>
+          <p>Ensures every vehicle passes our rigorous 150-point inspection.</p>
+        </div>
+      </div>
+      <div class="team-card reveal-up" style="--d:.45s">
+        <div class="t-img-box">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=400&q=80"
+            alt="Layla Hassan" />
+          <div class="t-overlay">
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="t-info">
+          <h3>Layla Hassan</h3>
+          <span class="t-role">Client Relations Director</span>
+          <p>Dedicated to delivering VIP experiences for our esteemed clients.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       WHY US
+  ══════════════════════════════ -->
+  <section class="why-section" id="why-us">
+    <div class="sec-head reveal-up">
+      <span class="sec-tag">Why My Car?</span>
+      <h2 class="sec-title">Features You'll <span class="accent">Love</span></h2>
+      <p class="sec-sub">We go beyond selling cars — we deliver an experience.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal-right" style="--d:.0s">
+        <div class="why-icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+        <h3>Certified Quality</h3>
+        <p>Every vehicle passes a rigorous 150-point inspection by certified engineers.</p>
+      </div>
+      <div class="why-card reveal-right" style="--d:.1s">
+        <div class="why-icon-box"><i class="fa-solid fa-handshake"></i></div>
+        <h3>Transparent Pricing</h3>
+        <p>No hidden fees. What you see is exactly what you pay — guaranteed.</p>
+      </div>
+      <div class="why-card reveal-right" style="--d:.2s">
+        <div class="why-icon-box"><i class="fa-solid fa-rotate"></i></div>
+        <h3>7-Day Returns</h3>
+        <p>Changed your mind? Return within 7 days — no questions, no hassle.</p>
+      </div>
+      <div class="why-card reveal-right" style="--d:.3s">
+        <div class="why-icon-box"><i class="fa-solid fa-truck-fast"></i></div>
+        <h3>48-Hour Delivery</h3>
+        <p>Get your car delivered to your doorstep within 48 hours, anywhere in the UAE.</p>
+      </div>
+      <div class="why-card reveal-right" style="--d:.4s">
+        <div class="why-icon-box"><i class="fa-solid fa-file-shield"></i></div>
+        <h3>2-Year Warranty</h3>
+        <p>All cars come with comprehensive warranty and 24/7 roadside assistance.</p>
+      </div>
+      <div class="why-card reveal-right" style="--d:.5s">
+        <div class="why-icon-box"><i class="fa-solid fa-headset"></i></div>
+        <h3>24/7 Expert Support</h3>
+        <p>Our automotive specialists are available around the clock to assist you.</p>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       ABOUT
+  ══════════════════════════════ -->
+  <section class="about-section" id="about">
+    <div class="about-grid">
+      <div class="about-text reveal-left">
+        <span class="sec-tag">About Us</span>
+        <h2 class="sec-title" style="margin-top:.6rem">Redefining Luxury<br /><span class="accent">Car Ownership</span>
+        </h2>
+        <p>My Car was founded with a singular vision: to make luxury car buying effortless, transparent, and exciting.
+          With over 15 years of expertise and 10,000+ satisfied clients, we are the UAE's most trusted premium car
+          platform.</p>
+        <p style="margin-top:1rem">Our carefully curated fleet features only certified BMW, Audi, Mercedes, and Porsche
+          models — each inspected, verified, and ready to drive.</p>
+        <div class="about-features">
+          <div class="ab-feat"><i class="fa-solid fa-shield-halved"></i> Certified Pre-Owned</div>
+          <div class="ab-feat"><i class="fa-solid fa-rotate"></i> 7-Day Returns</div>
+          <div class="ab-feat"><i class="fa-solid fa-headset"></i> 24/7 VIP Support</div>
+          <div class="ab-feat"><i class="fa-solid fa-file-contract"></i> Full Warranty</div>
+        </div>
+        <a href="#cars" class="btn-primary" style="margin-top:2rem;display:inline-flex">Browse Fleet <i
+            class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="about-visual reveal-right">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"
+            alt="My Car Showroom" />
+          <div class="about-img-shine"></div>
+        </div>
+        <div class="about-award">
+          <i class="fa-solid fa-trophy"></i>
+          <div class="award-text">#1<br /><span>Luxury Dealer</span></div>
+        </div>
+        <div class="about-floating-stat">
+          <span class="afs-num">15+</span>
+          <span class="afs-lbl">Years of Trust</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════ -->
+  <section class="testi-section" id="testimonials">
+    <div class="sec-head reveal-up">
+      <span class="sec-tag">Client Reviews</span>
+      <h2 class="sec-title">What They <span class="accent">Say</span></h2>
+      <p class="sec-sub">Real stories from satisfied clients who found their dream car with us.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal-up" style="--d:.0s">
+        <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+        <div class="testi-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p>"Absolutely seamless experience. Found my BMW M4 in 3 clicks, delivered in 2 days. My Car is the future of
+          car buying."</p>
+        <div class="testi-author">
+          <div class="testi-av">AK</div>
+          <div>
+            <strong>Ahmed Khalil</strong>
+            <span>Dubai, UAE</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal-up" style="--d:.15s">
+        <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+        <div class="testi-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p>"The Audi R8 I purchased was in mint condition. The certification process gave me complete peace of mind and
+          confidence."</p>
+        <div class="testi-author">
+          <div class="testi-av">SM</div>
+          <div>
+            <strong>Sara Mohamed</strong>
+            <span>Abu Dhabi, UAE</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal-up" style="--d:.3s">
+        <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+        <div class="testi-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+            class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <p>"Best luxury car platform in the Middle East. The filter is razor precise and the support team is truly
+          exceptional."</p>
+        <div class="testi-author">
+          <div class="testi-av">OA</div>
+          <div>
+            <strong>Omar Al-Rashid</strong>
+            <span>Riyadh, KSA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       NEWSLETTER
+  ══════════════════════════════ -->
+  <section class="newsletter-section reveal-up">
+    <div class="nl-inner">
+      <div class="nl-bg-orb"></div>
+      <div class="nl-text">
+        <span class="sec-tag">Stay Updated</span>
+        <h2 class="sec-title" style="margin-top:.6rem">Get <span class="accent">Exclusive Deals</span></h2>
+        <p>Subscribe to receive hot offers and new arrivals before anyone else.</p>
+      </div>
+      <form class="nl-form" id="newsletterForm">
+        <div class="nl-input">
+          <i class="fa-regular fa-envelope"></i>
+          <input type="email" placeholder="Enter your email address" required />
+        </div>
+        <button type="submit" class="btn-primary">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+  <!-- ══════════════════════════════
+       CONTACT
+  ══════════════════════════════ -->
+  <section class="contact-section" id="contact">
+    <div class="sec-head reveal-up">
+      <span class="sec-tag">Contact</span>
+      <h2 class="sec-title">Get In <span class="accent">Touch</span></h2>
+      <p class="sec-sub">Our luxury specialists are always here to assist you.</p>
+    </div>
+    <div class="contact-grid reveal-up" style="--d:.15s">
+      <div class="contact-info">
+        <div class="ci"><i class="fa-solid fa-location-dot"></i>
+          <div><strong>Address</strong><span>123 Prestige Ave, Dubai, UAE</span></div>
+        </div>
+        <div class="ci"><i class="fa-solid fa-phone"></i>
+          <div><strong>Phone</strong><span>+971 50 123 4567</span></div>
+        </div>
+        <div class="ci"><i class="fa-regular fa-envelope"></i>
+          <div><strong>Email</strong><span>info@mycar.ae</span></div>
+        </div>
+        <div class="ci"><i class="fa-regular fa-clock"></i>
+          <div><strong>Working Hours</strong><span>Mon – Sat: 9AM – 8PM</span></div>
+        </div>
+        <div class="contact-socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Email Address" required />
+        </div>
+        <input type="text" placeholder="Subject" />
+        <textarea rows="5" placeholder="Your Message…"></textarea>
+        <button type="submit" class="btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+  <!-- SELL BANNER -->
+  <section class="sell-banner-section">
+    <div class="sell-banner-inner">
+      <div class="sell-banner-text">
+        <h2>Looking to sell your car?</h2>
+        <p>Sell your car the more money way. No fees. No time-wasters.</p>
+        <a href="#contact" class="btn-sell-car">Sell My Car <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="sell-banner-art"><i class="fa-solid fa-car-side sell-art-icon"></i></div>
+    </div>
+  </section>
+  <!-- NEWSLETTER CARABIA -->
+  <section class="nl-carabia">
+    <div class="nl-carabia-inner">
+      <p class="nl-carabia-text">Subscribe for exclusive news and listings.</p>
+      <form class="nl-carabia-form" id="nlCarabiaForm">
+        <input type="email" placeholder="your@email.com" required />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+  <!-- FOOTER CARABIA -->
+  <footer class="footer footer-carabia">
+    <div class="footer-glow-line"></div>
+    <div class="footer-body reveal-up">
+      <div class="footer-brand-col">
+        <a href="#home" class="logo footer-logo">
+          <div class="logo-text-wrap">
+            <span class="logo-name">My<em>Car</em></span>
+            <span class="logo-tagline">LUXURY AUTOMOBILES</span>
+          </div>
+        </a>
+        <p class="footer-bio">Your gateway to elite automotive experiences. Luxury redefined, one drive at a time.</p>
+        <div class="footer-payments">
+          <i class="fa-brands fa-cc-visa"></i>
+          <i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-amex"></i>
+          <i class="fa-brands fa-cc-paypal"></i>
+        </div>
+        <div class="footer-socials">
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col-links">
+        <h4 class="fc-title">How it Works</h4>
+        <ul>
+          <li><a href="#how-it-works">How it Works</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#why-us">Features</a></li>
+        </ul>
+      </div>
+      <div class="footer-col-links">
+        <h4 class="fc-title">Buy Now</h4>
+        <ul>
+          <li><a href="#cars">All Cars</a></li>
+          <li><a href="#brands-sec">Browse Brands</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col-links">
+        <h4 class="fc-title">About Us</h4>
+        <ul>
+          <li><a href="#about">About MyCar</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col-contact">
+        <h4 class="fc-title">Contact Us</h4>
+        <div class="fci"><i class="fa-solid fa-location-dot"></i><span>MyCar Head Office, 6th Floor, Meydan Road, Dubai,
+            UAE</span></div>
+        <div class="fci"><i class="fa-regular fa-envelope"></i><span>info@mycar.ae</span></div>
+        <div class="fci"><i class="fa-brands fa-whatsapp"></i><span>+971 55 123 4567</span></div>
+        <a href="#contact" class="btn-footer-sell">Sell My Car</a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>&copy; 2026 <strong>MyCar</strong> &mdash; All rights reserved.</span>
+      <div class="fb-links"><a href="#">Privacy Policy</a><a href="#">User Agreement</a></div>
+    </div>
+  </footer>
+
+  <!-- BRAND PAGE (SPA) -->
+  <div class="spa-page" id="brandPage">
+    <div class="spa-header">
+      <div class="spa-header-inner">
+        <button class="spa-back-btn" id="brandPageBack"><i class="fa-solid fa-arrow-left"></i> Back to Home</button>
+        <div class="spa-brand-hero" id="brandHero">
+          <div class="spa-brand-icon" id="brandHeroIcon"></div>
+          <div>
+            <h1 class="spa-brand-title" id="brandHeroTitle"></h1>
+            <p class="spa-brand-sub" id="brandHeroSub"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="spa-content">
+      <div class="spa-filter-bar">
+        <span class="spa-result-count" id="brandResultCount"></span>
+        <div class="spa-sort"><label>Sort:</label><select id="brandSort">
+            <option value="">Default</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="year-desc">Year: Newest</option>
+          </select></div>
+      </div>
+      <div class="spa-cars-grid" id="brandCarsGrid"></div>
+    </div>
+  </div>
+
+  <!-- CAR DETAIL PAGE (SPA) -->
+  <div class="spa-page" id="carDetailPage">
+    <div class="spa-header">
+      <div class="spa-header-inner">
+        <button class="spa-back-btn" id="carDetailBack"><i class="fa-solid fa-arrow-left"></i> <span
+            id="carDetailBackLabel">Back</span></button>
+        <div class="detail-title-bar">
+          <h1 class="detail-page-title" id="detailTitle"></h1>
+          <div class="detail-price-actions">
+            <div class="detail-price-block">
+              <div class="detail-label-aed">AED Price</div>
+              <div class="detail-main-price" id="detailPrice"></div>
+            </div>
+            <div class="detail-finance-chip" id="detailFinance"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="spa-content detail-layout">
+      <div class="detail-left">
+        <div class="detail-gallery">
+          <div class="detail-main-img-wrap">
+            <img class="detail-main-img" id="detailMainImg" src="" alt="Car" />
+            <button class="gal-arrow gal-prev" id="galPrev"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="gal-arrow gal-next" id="galNext"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+          <div class="detail-thumbs" id="detailThumbs"></div>
+        </div>
+        <div class="detail-id-bar" id="detailIdBar"></div>
+        <div class="detail-section">
+          <h3 class="detail-sec-title">KEY FACTS</h3>
+          <div class="detail-key-facts" id="detailKeyFacts"></div>
+        </div>
+        <div class="detail-section">
+          <h3 class="detail-sec-title">DESCRIPTION</h3>
+          <p class="detail-desc" id="detailDesc"></p>
+        </div>
+        <div class="detail-section">
+          <h3 class="detail-sec-title">FAQs</h3>
+          <div class="faq-list">
+            <div class="faq-item"><button class="faq-q">How do I buy a car on MyCar? <i
+                  class="fa-solid fa-plus faq-icon"></i></button>
+              <div class="faq-a">Browse listings, click Buy Now or Make an Offer. Our team guides you through purchase,
+                financing, and delivery.</div>
+            </div>
+            <div class="faq-item"><button class="faq-q">Can I negotiate the price? <i
+                  class="fa-solid fa-plus faq-icon"></i></button>
+              <div class="faq-a">Yes! Use Make an Offer to send a custom price. Sellers can accept, reject, or counter.
+              </div>
+            </div>
+            <div class="faq-item"><button class="faq-q">Can I inspect or test drive the car? <i
+                  class="fa-solid fa-plus faq-icon"></i></button>
+              <div class="faq-a">Absolutely. Schedule a free test drive at our Dubai showroom or request a home visit.
+              </div>
+            </div>
+            <div class="faq-item"><button class="faq-q">What fees do I pay as a Buyer? <i
+                  class="fa-solid fa-plus faq-icon"></i></button>
+              <div class="faq-a">Zero buyer fees. The price you see is the price you pay.</div>
+            </div>
+            <div class="faq-item"><button class="faq-q">What if the car is not as described? <i
+                  class="fa-solid fa-plus faq-icon"></i></button>
+              <div class="faq-a">We offer a 7-day return policy with full refund, no questions asked.</div>
+            </div>
+            <a href="#contact" class="btn-primary" style="display:inline-flex;margin-top:1rem;gap:.5rem">See all FAQs <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="detail-section">
+          <h3 class="detail-sec-title">COMMENTS &amp; QUESTIONS</h3>
+          <div class="comments-box"><textarea class="comments-input" placeholder="Leave a comment"
+              rows="4"></textarea><button class="btn-comment-send" id="commentSendBtn">Send</button></div>
+          <div class="comments-prev-label">PREVIOUS COMMENTS &amp; QUESTIONS</div>
+          <div class="comments-list" id="commentsList"></div>
+        </div>
+      </div>
+      <div class="detail-right">
+        <div class="detail-overview-card">
+          <h3 class="detail-sec-title" style="margin-bottom:1.2rem">Overview</h3>
+          <div class="overview-grid" id="detailOverview"></div>
+        </div>
+        <div class="detail-similar-wrap">
+          <h3 class="detail-sec-title" style="margin-bottom:1rem">Similar Cars</h3>
+          <div class="similar-cars-list" id="similarCarsList"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ DETAIL PAGE FOOTER ══ -->
+    <footer class="detail-footer">
+      <div class="detail-footer-sell-bar">
+        <div class="detail-footer-sell-text">
+          <i class="fa-solid fa-car-side"></i>
+          <span>Looking to sell your car? Get the best price — No fees, No time-wasters.</span>
+        </div>
+        <a href="sell-my-car.html" class="detail-footer-sell-btn">
+          Sell My Car <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="detail-footer-body">
+        <div class="detail-footer-brand">
+          <a href="index.html" class="logo detail-footer-logo">
+            <div class="logo-text-wrap">
+              <span class="logo-name">My<em>Car</em></span>
+              <span class="logo-tagline">LUXURY AUTOMOBILES</span>
+            </div>
+          </a>
+          <p class="detail-footer-bio">Your gateway to elite automotive experiences. Luxury redefined, one drive at a
+            time.</p>
+          <div class="detail-footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="detail-footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#cars">Browse Cars</a></li>
+            <li><a href="index.html#brands-sec">Brands</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="detail-footer-links">
+          <h4>Top Brands</h4>
+          <ul>
+            <li><a href="index.html#cars">BMW</a></li>
+            <li><a href="index.html#cars">Audi</a></li>
+            <li><a href="index.html#cars">Mercedes-Benz</a></li>
+            <li><a href="index.html#cars">Porsche</a></li>
+            <li><a href="index.html#cars">Ferrari</a></li>
+            <li><a href="index.html#cars">Lamborghini</a></li>
+          </ul>
+        </div>
+
+        <div class="detail-footer-contact">
+          <h4>Contact Us</h4>
+          <div class="detail-fci"><i class="fa-solid fa-location-dot"></i><span>123 Prestige Ave, Dubai, UAE</span>
+          </div>
+          <div class="detail-fci"><i class="fa-solid fa-phone"></i><span>+971 50 123 4567</span></div>
+          <div class="detail-fci"><i class="fa-regular fa-envelope"></i><span>info@mycar.ae</span></div>
+          <div class="detail-fci"><i class="fa-regular fa-clock"></i><span>Mon–Sat: 9AM–8PM</span></div>
+        </div>
+      </div>
+
+      <div class="detail-footer-bar">
+        <span>© 2026 <strong>MyCar</strong> — All rights reserved.</span>
+        <div class="detail-footer-bar-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- AUTH MODAL -->
+  <div class="auth-modal-overlay" id="authModalOverlay" onclick="closeAuthModal()"></div>
+  <div class="auth-modal" id="authModal" role="dialog" aria-modal="true" aria-label="Login / Sign Up">
+    <button class="auth-modal-close" onclick="closeAuthModal()" aria-label="Close"><i
+        class="fa-solid fa-xmark"></i></button>
+    <!-- Brand -->
+    <div class="auth-brand">
+      <span class="auth-logo-name">My<em>Car</em></span>
+      <p class="auth-brand-sub">The Premium Car Marketplace</p>
+    </div>
+    <!-- Tabs -->
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="tabLogin" onclick="switchAuthTab('login')">Login</button>
+      <button class="auth-tab" id="tabSignup" onclick="switchAuthTab('signup')">Sign Up</button>
+    </div>
+    <!-- Login Form -->
+    <form class="auth-form" id="authFormLogin" onsubmit="return false;">
+      <div class="auth-field">
+        <label>Email Address</label>
+        <div class="auth-input-wrap">
+          <i class="fa-regular fa-envelope"></i>
+          <input type="email" placeholder="your@email.com" required />
+        </div>
+      </div>
+      <div class="auth-field">
+        <label>Password</label>
+        <div class="auth-input-wrap">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" placeholder="••••••••" id="loginPass" required />
+          <button type="button" class="auth-eye" onclick="togglePass('loginPass', this)"><i
+              class="fa-regular fa-eye"></i></button>
+        </div>
+      </div>
+      <div class="auth-options">
+        <label class="auth-check"><input type="checkbox" /> Remember me</label>
+        <a href="#" class="auth-forgot">Forgot Password?</a>
+      </div>
+      <button type="submit" class="auth-submit" id="loginSubmitBtn">Login</button>
+      <div class="auth-divider"><span>or continue with</span></div>
+      <div class="auth-social-btns">
+        <button class="auth-social-btn"><i class="fa-brands fa-google"></i> Google</button>
+        <button class="auth-social-btn"><i class="fa-brands fa-apple"></i> Apple</button>
+      </div>
+    </form>
+    <!-- Sign Up Form -->
+    <form class="auth-form" id="authFormSignup" style="display:none" onsubmit="return false;">
+      <div class="auth-row">
+        <div class="auth-field">
+          <label>First Name</label>
+          <div class="auth-input-wrap"><i class="fa-regular fa-user"></i><input type="text" placeholder="Ahmed"
+              required /></div>
+        </div>
+        <div class="auth-field">
+          <label>Last Name</label>
+          <div class="auth-input-wrap"><i class="fa-regular fa-user"></i><input type="text" placeholder="Ali"
+              required /></div>
+        </div>
+      </div>
+      <div class="auth-field">
+        <label>Email Address</label>
+        <div class="auth-input-wrap"><i class="fa-regular fa-envelope"></i><input type="email"
+            placeholder="your@email.com" required /></div>
+      </div>
+      <div class="auth-field">
+        <label>Phone Number</label>
+        <div class="auth-input-wrap"><i class="fa-solid fa-phone"></i><input type="tel"
+            placeholder="+971 50 000 0000" /></div>
+      </div>
+      <div class="auth-field">
+        <label>Password</label>
+        <div class="auth-input-wrap">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" placeholder="Min. 8 characters" id="signupPass" required />
+          <button type="button" class="auth-eye" onclick="togglePass('signupPass', this)"><i
+              class="fa-regular fa-eye"></i></button>
+        </div>
+      </div>
+      <button type="submit" class="auth-submit" id="signupSubmitBtn">Create Account</button>
+      <div class="auth-divider"><span>or sign up with</span></div>
+      <div class="auth-social-btns">
+        <button class="auth-social-btn"><i class="fa-brands fa-google"></i> Google</button>
+        <button class="auth-social-btn"><i class="fa-brands fa-apple"></i> Apple</button>
+      </div>
+      <p class="auth-terms">By creating an account you agree to our <a href="#">Terms</a> and <a href="#">Privacy
+          Policy</a>.</p>
+    </form>
+  </div>
+
+  <!-- Voice Toast -->
+  <div class="voice-toast" id="voiceToast">
+    <div class="vt-inner">
+      <div class="vt-waves"><span></span><span></span><span></span><span></span><span></span></div>
+      <p id="voiceToastText">Listening&hellip;</p>
+    </div>
+  </div>
+  <!-- Back To Top -->
+  <button class="btt" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+
+</html>
+
+<div class="footer-bar">
+  <span>&copy; 2024 <strong>MyCar</strong> — All Rights Reserved.</span>
+  <div class="fb-links">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms of Service</a>
+    <a href="#">Sitemap</a>
+  </div>
+</div>
+</footer>
+<!-- Voice Toast -->
+<div class="voice-toast" id="voiceToast">
+  <div class="vt-inner">
+    <div class="vt-waves"><span></span><span></span><span></span><span></span><span></span></div>
+    <p id="voiceToastText">Listening…</p>
+  </div>
+</div>
+<!-- Back To Top -->
+<button class="btt" id="backToTop" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+<script src="script.js"></script>
+</body>
+
+</html>
